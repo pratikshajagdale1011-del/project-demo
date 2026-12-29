@@ -1,4 +1,4 @@
 # project-demo
 This is My First Git Repository.
 <br>
-Author- pratiksha
+Author- Pratiksha Jagdale
